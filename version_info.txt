@@ -1,0 +1,30 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(2, 0, 0, 0),
+    prodvers=(2, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable(
+        u"040904B0",
+        [
+          StringStruct(u"CompanyName",      u"MYRA AI"),
+          StringStruct(u"FileDescription",  u"MYRA 2.0 - AI Personal Assistant"),
+          StringStruct(u"FileVersion",      u"2.0.0.0"),
+          StringStruct(u"InternalName",     u"MYRA"),
+          StringStruct(u"LegalCopyright",   u"2025 MYRA AI"),
+          StringStruct(u"OriginalFilename", u"MYRA.exe"),
+          StringStruct(u"ProductName",      u"MYRA 2.0"),
+          StringStruct(u"ProductVersion",   u"2.0.0.0"),
+        ]
+      )
+    ]),
+    VarFileInfo([VarStruct(u"Translation", [0x0409, 1200])])
+  ]
+)

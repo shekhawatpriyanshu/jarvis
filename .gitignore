@@ -1,0 +1,61 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# PyInstaller
+*.spec~
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs and runtime files
+*.log
+control_log.txt
+mic_state.txt
+speaking_state.txt
+
+# OS metadata
+Thumbs.db
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local memory/cache/data
+memory/
+converted_files/
+
+# Windows and temporary files
+~$*
+*.tmp
+*.bak
